@@ -1,3 +1,23 @@
+## PDF의 단점 + 해결
+
+**종이로 출력하고 공유할 때 PDF가 잘 되는데, 인터넷으로 공유할 때 문제 점 있어:**
+1. 작은 휴대폰 화면에서 읽기가 어려워 (아니면 큰 PC 화면에서 어려워)
+2. 파일 용량이 크니까 바로 뜨지않아. 시간 오래 걸려
+3. PDF 인터랙티브 하지않아. 지도 같은 것 기능이 없어
+
+그래서 보통 인터넷으로 공유할 때 PDF보다 web 기술이 더 나.
+
+PDF가 큰 단점 하나 더 있어: 편집/수정이 어려워
+- 내용과 style (색깔, font, 배치, 순서 등등) 분리 되지 않아.
+- 그래서 style 수정 하려면 매물마다 똑같은 작업 여러번 해야 돼.
+- 그리고 주소 수정 하면 지도도 수정 해야 돼 (내용 분리 됐으면 수정 조주를 한 곳에서 수정하고 지도가 자동 적용하게 만들 수 있어)
+
+그래서 내용과 presentation 분리 하는 것 추천해:
+- Google sheets
+- DB (Database)
+- 전용 CMS (Content Management System)
+- 등등
+
 ## 2025년05월 (부동산 홍보 email)
 - https://veneer.leftium.com/v/s.1pk4C9jFI02CnZaxo9obsD4oAmLlaC1D2UOm3TjYvr60
 - https://github.com/Leftium/veneer/commits/main/
