@@ -5,6 +5,11 @@
 - https://hyunwoo.leftium.com
 - https://github.com/Leftium/hyunwoo/commits/main
 
+![image](https://github.com/user-attachments/assets/8fa7a86a-9769-463b-aaac-d0d95798721c)
+
+![image](https://github.com/user-attachments/assets/a13fd31e-9025-420e-998b-23798d910b6b)
+
+
 
 ## 2019년06월
 - https://re.leftium.com
@@ -20,4 +25,4 @@
 
 
 ## 2019년06월 - 2022년08월 (공통)
-- https://docs.google.com/spreadsheets/d/1rZIamMwIMADe26y-aR1cxRAwfjrV12ejjfXVUe3NR3o/edit?gid=0#gid=0
+- https://docs.google.com/spreadsheets/d/1rZIamMwIMADe26y-aR1cxRAwfjrV12ejjfXVUe3NR3o/edit
