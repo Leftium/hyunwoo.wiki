@@ -1,6 +1,9 @@
 ## 2025년05월 (email 홍보 자료/기능)
 - https://veneer.leftium.com/v/s.1pk4C9jFI02CnZaxo9obsD4oAmLlaC1D2UOm3TjYvr60
 - https://github.com/Leftium/veneer/commits/main/
+- https://forms.gle/Tf9ovi9aJmEsMUSm7
+- https://gg.leftium.com/pretty/form?u=https%3A%2F%2Fforms.gle%2FTf9ovi9aJmEsMUSm7
+- https://docs.google.com/spreadsheets/d/1pk4C9jFI02CnZaxo9obsD4oAmLlaC1D2UOm3TjYvr60/edit
 
 ### Screen shot
 ![image](https://github.com/user-attachments/assets/bcecbd33-f98b-4b2b-b956-129a8d628ce6)
@@ -36,5 +39,5 @@
 
 
 
-## 2019년06월 - 2022년08월 (공통)
+## 2019년06월 + 2022년08월 (공통)
 - https://docs.google.com/spreadsheets/d/1rZIamMwIMADe26y-aR1cxRAwfjrV12ejjfXVUe3NR3o/edit
