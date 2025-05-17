@@ -20,6 +20,15 @@ PDF가 큰 단점 하나 더 있어: 편집/수정이 힌들어
 - 전용 CMS (Content Management System)
 - 등등
 
+# 예제 web app
+
+- 아래 web app이 그냥 예제야.
+- 최소한 기간에 거능성 보여 주려고 하는데, 이미 개발중 project 수정했어. 그래서 100% 안 맞을 수 있어.
+- 그래서 주요 기능 보는 것 중요해.
+- 완선 하면 사용감이 더 좋고 더 예쁠텐데, 시간 투자 해야 돼. (마지막 20%가 시간 80% 소비 돼)
+- 시간 투자하고 안 쓰게 되면 아깝잖아
+
+
 ## 2025년05월 (부동산 홍보 email)
 - https://veneer.leftium.com/v/s.1pk4C9jFI02CnZaxo9obsD4oAmLlaC1D2UOm3TjYvr60
 - https://github.com/Leftium/veneer/commits/main/
