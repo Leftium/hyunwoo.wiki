@@ -1,4 +1,4 @@
-## 2025년05월 (email 홍보 자료/기능)
+## 2025년05월 (부동산 홍보 email)
 - https://veneer.leftium.com/v/s.1pk4C9jFI02CnZaxo9obsD4oAmLlaC1D2UOm3TjYvr60
 - https://github.com/Leftium/veneer/commits/main/
 - https://forms.gle/Tf9ovi9aJmEsMUSm7
@@ -13,7 +13,7 @@
 
 
 
-## 2022년08월 (계시판)
+## 2022년08월 (부동산 매물 계시판)
 - https://hyunwoo.leftium.com
 - https://github.com/Leftium/hyunwoo/commits/main
 
