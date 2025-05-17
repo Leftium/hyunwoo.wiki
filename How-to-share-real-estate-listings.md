@@ -24,7 +24,7 @@
 
 
 
-## 2019년06월 (지도 누르면 정보 표시)
+## 2019년06월 (지도 누르면 부동산 정보 표시)
 - https://re.leftium.com
 - https://github.com/Leftium/realestate/commits/main/
 
